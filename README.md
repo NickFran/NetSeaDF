@@ -9,10 +9,6 @@
 
 
 NetSeaDF, a cross-platform desktop application for geospatial mapping and data visualization of ARGO float datasets.
-## Additional information
-This application is made in accordance with research needs of the Opera Lab at University Of Rhode Island's Graduate School Of Oceanography.
-
-Developed during URI GSO's OECI B2OE Program.
 
 ## Features
 * Importing multiple datasets
